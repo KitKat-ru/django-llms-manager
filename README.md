@@ -9,24 +9,23 @@
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit)](https://github.com/pre-commit/pre-commit)
 
-Manage `llms.txt` and `llms-full.txt` content for AI assistants through the Django
-admin. Edit Markdown or import a UTF-8 file, save revisions, review changes, and
-publish a selected version at the site root or in a nested directory.
+`django-llms-manager` is a reusable Django app for managing `llms.txt` and
+`llms-full.txt` through the Django admin.
 
-Requires Python 3.10+ and Django 4.2+. Supported Python/Django combinations follow
-[Django's compatibility table](https://docs.djangoproject.com/en/stable/faq/install/#what-python-version-can-i-use-with-django).
+[`llms.txt`](https://llmstxt.org/) is a proposal for giving AI assistants a curated
+overview of a website and links to its content.
 
-CI checks the following 22 Python/Django combinations, using the latest available
-patch release of each Django series:
+## Features
 
-| Python | Django series |
-| --- | --- |
-| 3.10 | 4.2, 5.0, 5.1, 5.2 |
-| 3.11 | 4.2, 5.0, 5.1, 5.2 |
-| 3.12 | 4.2, 5.0, 5.1, 5.2, 6.0, 6.1 |
-| 3.13 | 5.1, 5.2, 6.0, 6.1 |
-| 3.14 | 5.2, 6.0, 6.1 |
-| 3.15 | 6.1 |
+- Edit Markdown in the Django admin or import a UTF-8 file.
+- Keep immutable revision history and compare changes with the published revision.
+- Preview content before publishing and restore any previous revision.
+- Publish both file names at the site root or under nested paths such as
+  `/courses/llms.txt`.
+- Store revision files through Django's default storage, using local files or S3
+  configured by the host project.
+
+Requires Python 3.10+ and Django 4.2+.
 
 ## Setup
 
@@ -140,6 +139,23 @@ Only `200` responses are cached, including empty publications. Responses with
 status `404` or `400` are not cached. Cached text also remains available until
 expiry if its storage file is lost or damaged. Admin previews read directly from
 storage. This server-side cache does not add HTTP cache headers.
+
+## Compatibility
+
+Supported Python/Django combinations follow
+[Django's compatibility table](https://docs.djangoproject.com/en/stable/faq/install/#what-python-version-can-i-use-with-django).
+
+CI checks the following 22 Python/Django combinations, using the latest available
+patch release of each Django series:
+
+| Python | Django series |
+| --- | --- |
+| 3.10 | 4.2, 5.0, 5.1, 5.2 |
+| 3.11 | 4.2, 5.0, 5.1, 5.2 |
+| 3.12 | 4.2, 5.0, 5.1, 5.2, 6.0, 6.1 |
+| 3.13 | 5.1, 5.2, 6.0, 6.1 |
+| 3.14 | 5.2, 6.0, 6.1 |
+| 3.15 | 6.1 |
 
 ## Development
 

@@ -2,6 +2,7 @@
 
 [![Tests](https://github.com/KitKat-ru/django-llms-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/KitKat-ru/django-llms-manager/actions/workflows/tests.yml)
 [![PyPI](https://img.shields.io/pypi/v/django-llms-manager)](https://pypi.org/project/django-llms-manager/)
+[![Django Packages](https://img.shields.io/badge/Django_Packages-django--llms--manager-8c3c26)](https://djangopackages.org/packages/p/django-llms-manager/)
 [![Downloads](https://img.shields.io/pypi/dm/django-llms-manager)](https://pypistats.org/packages/django-llms-manager)
 [![Python](https://img.shields.io/pypi/pyversions/django-llms-manager)](https://pypi.org/project/django-llms-manager/)
 [![Django](https://img.shields.io/pypi/frameworkversions/django/django-llms-manager)](https://pypi.org/project/django-llms-manager/)
